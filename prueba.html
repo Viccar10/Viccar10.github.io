@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Navegación interna</title>
+  <style>
+    /* Opcional: scroll suave */
+    html {
+      scroll-behavior: smooth;
+    }
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: #111;
+      padding: 10px 16px;
+    }
+    nav a {
+      color: #fff;
+      margin-right: 12px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    section {
+      min-height: 100vh; /* Para ver el efecto de desplazamiento */
+      padding: 80px 20px; /* Espacio para no quedar debajo del nav */
+      border-bottom: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Inicio</h2>
+    <p>Bienvenido a la página. Esta es la sección de inicio.</p>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <p>Descripción de servicios ofrecidos.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Información de contacto y formulario.</p>
+  </section>
+</body>
+</html>
